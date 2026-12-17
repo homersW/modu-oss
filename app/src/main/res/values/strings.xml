@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="app_name">墨读</string>
+    <string name="tab_bookshelf">书架</string>
+    <string name="tab_settings">设置</string>
+</resources>

@@ -1,0 +1,128 @@
+[
+  {
+    "file": "01-epub2-ncx.epub",
+    "purpose": "EPUB2 + NCX 目录",
+    "sizeBytes": 2290,
+    "entries": 7,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "02-epub3-nav.epub",
+    "purpose": "EPUB3 + nav 目录",
+    "sizeBytes": 2415,
+    "entries": 7,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "03-complex-css.epub",
+    "purpose": "复杂 CSS（浮动/超宽表格/绝对定位/超大字号）",
+    "sizeBytes": 2270,
+    "entries": 6,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "04-footnote.epub",
+    "purpose": "脚注 noteref + aside",
+    "sizeBytes": 1775,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "05-missing-image.epub",
+    "purpose": "缺图降级",
+    "sizeBytes": 1746,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "06-script-inject.epub",
+    "purpose": "脚本注入（必须拦截）",
+    "sizeBytes": 1832,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "07-remote-resource.epub",
+    "purpose": "远程资源（必须拦截）",
+    "sizeBytes": 1843,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "08-drm.epub",
+    "purpose": "DRM 保护（必须提示不支持）",
+    "sizeBytes": 2012,
+    "entries": 7,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "09-truncated.epub",
+    "purpose": "文件截断损坏",
+    "sizeBytes": 909,
+    "entries": -1,
+    "intentionallyCorrupt": true
+  },
+  {
+    "file": "10-fixed-layout.epub",
+    "purpose": "固定版式 pre-paginated",
+    "sizeBytes": 1760,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "11-no-toc.epub",
+    "purpose": "无任何目录（仅 spine）",
+    "sizeBytes": 1660,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "12-deep-path.epub",
+    "purpose": "深层相对路径",
+    "sizeBytes": 2137,
+    "entries": 7,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "13-toc-fragment.epub",
+    "purpose": "目录锚点 fragment",
+    "sizeBytes": 2152,
+    "entries": 6,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "14-wrapped-dir.epub",
+    "purpose": "整包多套一层目录（按路径尾部兜底）",
+    "sizeBytes": 2140,
+    "entries": 6,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "15-case-mismatch.epub",
+    "purpose": "OPF 大小写与实际条目名不一致",
+    "sizeBytes": 2056,
+    "entries": 6,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "16-no-spine.epub",
+    "purpose": "空 spine（按包里 XHTML 兜底）",
+    "sizeBytes": 1613,
+    "entries": 5,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "17-opf-mismatch.epub",
+    "purpose": "container 指名的 OPF 不存在",
+    "sizeBytes": 2074,
+    "entries": 6,
+    "intentionallyCorrupt": false
+  },
+  {
+    "file": "18-no-container.epub",
+    "purpose": "完全没有 container.xml（走暴力模式）",
+    "sizeBytes": 1006,
+    "entries": 4,
+    "intentionallyCorrupt": false
+  }
+]
